@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Ingawale | Front-End Developer</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header / Hero -->
+<header>
+    <div class="container">
+        <h1>Hi, I'm Gaurav Ingawale</h1>
+        <p>Front-End Developer | HTML, CSS, JavaScript</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- About Me -->
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>I am a passionate front-end developer with experience in creating responsive and modern websites using HTML, CSS, and JavaScript. I enjoy crafting clean and user-friendly interfaces that provide great user experiences.</p>
+        <h3>Skills</h3>
+        <ul class="skills">
+            <li>HTML5</li>
+            <li>CSS3 / Flexbox / Grid</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Responsive Design</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Projects -->
+<!-- Projects Section -->
+<section id="projects">
+    <div class="container">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <img src="images/project1.png" alt="Portfolio Website">
+                <h3>Portfolio Website</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <img src="images/project2.png" alt="Weather App">
+                <h3>Weather App</h3>
+                <p>HTML, CSS, API</p>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="images/project3.png" alt="Task Manager">
+                <h3>Task Manager</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="formMessage"></p>
+
+        <div class="social">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
